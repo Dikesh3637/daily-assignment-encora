@@ -18,7 +18,7 @@ public class BorrowService {
 
   private BorrowRepository borrowRepository;
 
-  private final String BOOK_SERVICE_URL = "http://localhost:8080/book/borrow";
+  private final String BOOK_SERVICE_URL = "http://book-service/book/borrow";
 
   public BorrowService(RestTemplate restTemplate, BorrowRepository borrowRepository) {
     this.restTemplate = restTemplate;

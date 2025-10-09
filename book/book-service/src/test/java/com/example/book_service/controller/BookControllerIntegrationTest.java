@@ -149,5 +149,6 @@ class BookControllerIntegrationTest {
         .put("/book/borrow")
         .then()
         .statusCode(500); // Will be 400 after adding ControllerAdvice
+    // TODO: should change the return status code after adding the controller advice
   }
 }
